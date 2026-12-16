@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 08, 2026",
+    "last_updated": "December 16, 2026",
     "downloads": {
         "pdf": "https://drive.google.com/uc?export=download&id=1gC_iZJLeoH-_A9waEBsoNpv8BbnvvdnR",
         "excel": "https://drive.google.com/uc?export=download&id=1jphLKnNkJ26SGBvUR6F9e8Gb7kV0ROQx"
@@ -106,16 +106,6 @@
             "image": "images/25440PSC.png"
         },
         {
-            "id": "AF-202BKC",
-            "name": "BRENTWOOD 2.0 AIR Fryer, Copper",
-            "category": "Air Fryer & Toaster",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Air Fryer & Toaster",
-            "price": "50.00",
-            "available": 999,
-            "image": "images/AF-202BKC.png"
-        },
-        {
             "id": "AF-2400SI",
             "name": "Brentwood 24-Qt Convection Air Fryer Toaster Oven, Silver",
             "category": "Air Fryer & Toaster",
@@ -182,7 +172,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Air Fryer & Toaster",
             "price": "40.00",
-            "available": 999,
+            "available": 8,
             "image": "images/TS-120.png"
         },
         {
@@ -242,7 +232,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Air Fryer & Toaster",
             "price": "26.00",
-            "available": 999,
+            "available": 9,
             "image": "images/TS-284.png"
         },
         {
@@ -254,16 +244,6 @@
             "price": "45.00",
             "available": 999,
             "image": "images/TS-345R.png"
-        },
-        {
-            "id": "TS-651",
-            "name": "BRENTWOOD Panini Maker - SS",
-            "category": "Air Fryer & Toaster",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Air Fryer & Toaster",
-            "price": "42.00",
-            "available": 999,
-            "image": "images/TS-651.png"
         },
         {
             "id": "WGR1-1011-BLK",
@@ -326,16 +306,6 @@
             "image": "images/WTO1-1022-WHT.png"
         },
         {
-            "id": "CR1860D",
-            "name": "Borne Digital AM/FM Clock Radio w/ AUX-in",
-            "category": "Alarm Clocks",
-            "parent_category": "Home & Office",
-            "sub_category": "Alarm Clocks",
-            "price": "18.00",
-            "available": 999,
-            "image": "images/CR1860D.png"
-        },
-        {
             "id": "HPXSPBT14",
             "name": "Sentry Speaker w/ Clock",
             "category": "Alarm Clocks",
@@ -344,16 +314,6 @@
             "price": "24.00",
             "available": 999,
             "image": "images/HPXSPBT14.png"
-        },
-        {
-            "id": "WAC5-1002-BLK",
-            "name": "AIWA RGB Clock with USB Output",
-            "category": "Alarm Clocks",
-            "parent_category": "Home & Office",
-            "sub_category": "Alarm Clocks",
-            "price": "10.00",
-            "available": 999,
-            "image": "images/WAC5-1002-BLK.png"
         },
         {
             "id": "CK-CB26GR",
@@ -526,16 +486,6 @@
             "image": "images/ED-770.png"
         },
         {
-            "id": "FP-549W",
-            "name": "BRENTWOOD 2-Speed Food Processor, White",
-            "category": "Blenders & Mixers",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "30.00",
-            "available": 6,
-            "image": "images/FP-549W.png"
-        },
-        {
             "id": "FP-581",
             "name": "BRENTWOOD Select 12-Cup Food Processor, SS",
             "category": "Blenders & Mixers",
@@ -592,7 +542,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "25.00",
-            "available": 999,
+            "available": 7,
             "image": "images/HB-38BK.png"
         },
         {
@@ -736,16 +686,6 @@
             "image": "images/JB-920W.png"
         },
         {
-            "id": "JBS-1000BK",
-            "name": "BRENTWOOD Select Professional Smart Blender w/ 1000w Ice Crushing Power, Large 8.5-Cup Plastic Jar, SS Blades, Black",
-            "category": "Blenders & Mixers",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "70.00",
-            "available": 7,
-            "image": "images/JBS-1000BK.png"
-        },
-        {
             "id": "JBS-500BK",
             "name": "BRENTWOOD Select 10-Spd Countertop Blender w/ Pulse Button, 5.3-Cup Glass Jar, SS Blades, Black",
             "category": "Blenders & Mixers",
@@ -754,16 +694,6 @@
             "price": "50.00",
             "available": 999,
             "image": "images/JBS-500BK.png"
-        },
-        {
-            "id": "JC-452B",
-            "name": "BRENTWOOD 2 Speed Juice Extractor, Black",
-            "category": "Blenders & Mixers",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "50.00",
-            "available": 999,
-            "image": "images/JC-452B.png"
         },
         {
             "id": "JC-452W",
@@ -796,16 +726,6 @@
             "image": "images/MC-102W.png"
         },
         {
-            "id": "MC-109W",
-            "name": "BRENTWOOD Mini Food Chopper - White",
-            "category": "Blenders & Mixers",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "15.00",
-            "available": 999,
-            "image": "images/MC-109W.png"
-        },
-        {
             "id": "MG-400BK",
             "name": "BRENTWOOD Electric Meat Grinder 400W, Black",
             "category": "Blenders & Mixers",
@@ -832,7 +752,7 @@
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Blenders & Mixers",
             "price": "1.00",
-            "available": 999,
+            "available": 8,
             "image": "images/R56202-RBO.png"
         },
         {
@@ -896,26 +816,6 @@
             "image": "images/WBL1-1010-BLK.png"
         },
         {
-            "id": "WBL1-1010-WHT",
-            "name": "AIWA 5-Speed Hand Mixer, White",
-            "category": "Blenders & Mixers",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "16.00",
-            "available": 999,
-            "image": "images/WBL1-1010-WHT.png"
-        },
-        {
-            "id": "EPB-3002",
-            "name": "Emerson BT Boombox cass-AM/FM-CD-MP3",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "117.00",
-            "available": 999,
-            "image": "images/EPB-3002.png"
-        },
-        {
             "id": "FBX390K",
             "name": "Fisher Dual LED Ring Light Boombox, Black",
             "category": "Boombox",
@@ -924,16 +824,6 @@
             "price": "20.00",
             "available": 999,
             "image": "images/FBX390K.png"
-        },
-        {
-            "id": "J-250BT-BLK",
-            "name": "QFX Portable CD Player and Cassette Recorder BT + AM/FM Radio Boombox, Black",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "85.00",
-            "available": 999,
-            "image": "images/J-250BT-BLK.png"
         },
         {
             "id": "J-290BT-BLK",
@@ -954,16 +844,6 @@
             "price": "32.00",
             "available": 999,
             "image": "images/LX-30-BLK.png"
-        },
-        {
-            "id": "LX-30-CAMO",
-            "name": "Dolphin Portable Boombox BT Speaker, Camo",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "32.00",
-            "available": 6,
-            "image": "images/LX-30-CAMO.png"
         },
         {
             "id": "PRCD667",
@@ -994,26 +874,6 @@
             "price": "23.00",
             "available": 999,
             "image": "images/PRCST100.png"
-        },
-        {
-            "id": "SBX360K",
-            "name": "Fisher Encore PRO Wireless LED Boombox",
-            "category": "Boombox",
-            "parent_category": "Audio",
-            "sub_category": "Boombox",
-            "price": "45.00",
-            "available": 6,
-            "image": "images/SBX360K.png"
-        },
-        {
-            "id": "CD-60R",
-            "name": "Jensen Portable CD Player w/ Bass Boost",
-            "category": "CD/DVD Player",
-            "parent_category": "Electronics",
-            "sub_category": "CD/DVD Player",
-            "price": "26.00",
-            "available": 6,
-            "image": "images/CD-60R.png"
         },
         {
             "id": "DVD350H",
@@ -1094,16 +954,6 @@
             "price": "27.00",
             "available": 999,
             "image": "images/VP-109-BLK.png"
-        },
-        {
-            "id": "FPB2225K",
-            "name": "Fisher 20,000 MAH Power Bank with Built-in Cables, Black",
-            "category": "Cables",
-            "parent_category": "Electronics",
-            "sub_category": "Cables",
-            "price": "17.00",
-            "available": 999,
-            "image": "images/FPB2225K.png"
         },
         {
             "id": "VH26HHR",
@@ -1274,16 +1124,6 @@
             "price": "17.00",
             "available": 999,
             "image": "images/CG-158W.png"
-        },
-        {
-            "id": "CTS-1000",
-            "name": "BRENTWOOD 34oz Vacuum SS Coffee Carafe",
-            "category": "Coffee & Tea",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Coffee & Tea",
-            "price": "14.00",
-            "available": 9,
-            "image": "images/CTS-1000.png"
         },
         {
             "id": "GF-P1549-1042-RBO",
@@ -1696,6 +1536,16 @@
             "image": "images/BCF5201R.png"
         },
         {
+            "id": "BHF136193153ERB/ROA",
+            "name": "Pelonis 23\" Tower Heater RB",
+            "category": "Fans",
+            "parent_category": "Refurbished / Reconditioned",
+            "sub_category": "Fans",
+            "price": "35.00",
+            "available": 999,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "DQ1709/XS",
             "name": "Hyper Tough Heavy Duty Multipurpose Utility Heater",
             "category": "Fans",
@@ -1882,7 +1732,7 @@
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Fans",
             "price": "30.00",
-            "available": 9,
+            "available": 6,
             "image": "images/MSH20Q3ABB-RBO.png"
         },
         {
@@ -1894,16 +1744,6 @@
             "price": "30.00",
             "available": 999,
             "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
-        },
-        {
-            "id": "MSH20Q3AWW/RBO",
-            "name": "Midea Radiant Quartz Space Heater RB - White",
-            "category": "Fans",
-            "parent_category": "Refurbished / Reconditioned",
-            "sub_category": "Fans",
-            "price": "30.00",
-            "available": 999,
-            "image": "images/MSH20Q3AWW-RBO.png"
         },
         {
             "id": "MSH20Q3AWW/ROA",
@@ -1926,6 +1766,16 @@
             "image": "images/MSHC23R6-RBO.png"
         },
         {
+            "id": "MSHC23R6/ROA",
+            "name": "Midea 23\" Tower Dual-Flex Heater w/ Remote, RB",
+            "category": "Fans",
+            "parent_category": "Refurbished / Reconditioned",
+            "sub_category": "Fans",
+            "price": "35.00",
+            "available": 999,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "MSWMT24JR/RBO",
             "name": "Mainstays 36\" Tall 3-Speed Oscillating Tower Fan, Black, RB",
             "category": "Fans",
@@ -1944,16 +1794,6 @@
             "price": "24.00",
             "available": 999,
             "image": "images/MSWMT24MW-RBO.png"
-        },
-        {
-            "id": "PSH08F1ABB/ROA",
-            "name": "Pelonis 1500W 3-Spd Fan Forced Heater, RB, Black",
-            "category": "Fans",
-            "parent_category": "Refurbished / Reconditioned",
-            "sub_category": "Fans",
-            "price": "20.00",
-            "available": 9,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "PSH20Q3AWW/RBO",
@@ -2052,7 +1892,7 @@
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Fans",
             "price": "35.00",
-            "available": 8,
+            "available": 7,
             "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
@@ -2222,7 +2062,7 @@
             "parent_category": "Audio",
             "sub_category": "Headphones & Earphones",
             "price": "13.00",
-            "available": 999,
+            "available": 9,
             "image": "images/HP-E160BLK.png"
         },
         {
@@ -2842,7 +2682,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "60.00",
-            "available": 6,
+            "available": 999,
             "image": "images/B20PXP78-A70B.png"
         },
         {
@@ -2892,7 +2732,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "50.00",
-            "available": 999,
+            "available": 9,
             "image": "images/DF-730S.png"
         },
         {
@@ -2982,7 +2822,7 @@
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Heating & Cooking",
             "price": "100.00",
-            "available": 7,
+            "available": 6,
             "image": "images/NN-SC64MBC-RB.png"
         },
         {
@@ -3022,18 +2862,8 @@
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Heating & Cooking",
             "price": "100.00",
-            "available": 999,
+            "available": 6,
             "image": "images/NNSU64LBC-RBO.png"
-        },
-        {
-            "id": "NNSU64LWC/RBO",
-            "name": "Panasonic Countertop Microwave Oven, 1.3 Cu Ft 1100W, RB, White",
-            "category": "Heating & Cooking",
-            "parent_category": "Refurbished / Reconditioned",
-            "sub_category": "Heating & Cooking",
-            "price": "100.00",
-            "available": 7,
-            "image": "images/NNSU64LWC-RBO.png"
         },
         {
             "id": "NNSU65NWC/RBO",
@@ -3166,16 +2996,6 @@
             "image": "images/TS-1045BK.png"
         },
         {
-            "id": "TS-124R",
-            "name": "Brentwood 12\" Non-Stick Pizza Maker and Grill with Timer, Red",
-            "category": "Heating & Cooking",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Heating & Cooking",
-            "price": "58.00",
-            "available": 7,
-            "image": "images/TS-124R.png"
-        },
-        {
             "id": "TS-127",
             "name": "BRENTWOOD SS Electric Tortilla Maker",
             "category": "Heating & Cooking",
@@ -3282,7 +3102,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "35.00",
-            "available": 999,
+            "available": 6,
             "image": "images/TS-821.png"
         },
         {
@@ -3312,7 +3132,7 @@
             "parent_category": "Audio",
             "sub_category": "Home Audio",
             "price": "62.00",
-            "available": 999,
+            "available": 9,
             "image": "images/FSB228K-GT-DI.png"
         },
         {
@@ -3386,16 +3206,6 @@
             "image": "images/ER-7002-RD.png"
         },
         {
-            "id": "J-230BT-BLK",
-            "name": "QFX Radio Cassette Recorder - Black",
-            "category": "Home Radio",
-            "parent_category": "Audio",
-            "sub_category": "Home Radio",
-            "price": "45.00",
-            "available": 999,
-            "image": "images/J-230BT-BLK.png"
-        },
-        {
             "id": "J-230BT-BLU",
             "name": "QFX Radio Cassette Recorder - Blue",
             "category": "Home Radio",
@@ -3404,16 +3214,6 @@
             "price": "45.00",
             "available": 999,
             "image": "images/J-230BT-BLU.png"
-        },
-        {
-            "id": "J-230BT-RED",
-            "name": "QFX Radio Cassette Recorder - Red",
-            "category": "Home Radio",
-            "parent_category": "Audio",
-            "sub_category": "Home Radio",
-            "price": "45.00",
-            "available": 999,
-            "image": "images/J-230BT-RED.png"
         },
         {
             "id": "MPX-420",
@@ -3434,26 +3234,6 @@
             "price": "35.00",
             "available": 999,
             "image": "images/MPX-8080.png"
-        },
-        {
-            "id": "R-16",
-            "name": "QFX Portable Rechargeable BT AM/FM Radio + USB/TF Music Player, Black",
-            "category": "Home Radio",
-            "parent_category": "Audio",
-            "sub_category": "Home Radio",
-            "price": "9.00",
-            "available": 999,
-            "image": "images/R-16.png"
-        },
-        {
-            "id": "R-333BT-BLK",
-            "name": "QFX 3 Band Radio FM/AM w/flashlight",
-            "category": "Home Radio",
-            "parent_category": "Audio",
-            "sub_category": "Home Radio",
-            "price": "25.00",
-            "available": 999,
-            "image": "images/R-333BT-BLK.png"
         },
         {
             "id": "R-334BT-BLK",
@@ -3482,7 +3262,7 @@
             "parent_category": "Audio",
             "sub_category": "Home Radio",
             "price": "28.00",
-            "available": 999,
+            "available": 8,
             "image": "images/R-334BT-RED.png"
         },
         {
@@ -3526,16 +3306,6 @@
             "image": "images/CE-IR941.png"
         },
         {
-            "id": "IM-36CR",
-            "name": "Impress Cord Reel Iron - NS/SPR/BST",
-            "category": "Irons",
-            "parent_category": "Home & Office",
-            "sub_category": "Irons",
-            "price": "16.00",
-            "available": 6,
-            "image": "images/IM-36CR.png"
-        },
-        {
             "id": "MPI-51BK",
             "name": "BRENTWOOD Non-Stick Steam Iron w/ 8ft Cord",
             "category": "Irons",
@@ -3544,16 +3314,6 @@
             "price": "15.00",
             "available": 999,
             "image": "images/MPI-51BK.png"
-        },
-        {
-            "id": "MPI-69BKRG",
-            "name": "Brentwood Non-Stick Steam Iron with Temp. Dial, Spray, & Self-Cleaning Functions, Black Rose Gold",
-            "category": "Irons",
-            "parent_category": "Home & Office",
-            "sub_category": "Irons",
-            "price": "25.00",
-            "available": 999,
-            "image": "images/MPI-69BKRG.png"
         },
         {
             "id": "CE-CO109",
@@ -3596,16 +3356,6 @@
             "image": "images/MS81-020-100-52.png"
         },
         {
-            "id": "TS-1002",
-            "name": "Brentwood Knife and Tool Sharpener - Blk",
-            "category": "Kitchen accessories",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Kitchen accessories",
-            "price": "22.00",
-            "available": 7,
-            "image": "images/TS-1002.png"
-        },
-        {
             "id": "BWDS",
             "name": "Black & Decker Washer & Dryer Stand",
             "category": "Major Appliances",
@@ -3646,6 +3396,16 @@
             "image": "images/FW100-1388AS.png"
         },
         {
+            "id": "FW35-1508",
+            "name": "GOLDEN 7.7 LB/3.5 KG Portable Washer - White",
+            "category": "Major Appliances",
+            "parent_category": "Major Appliances",
+            "sub_category": "Laundry",
+            "price": "275.00",
+            "available": 999,
+            "image": "images/FW35-1508.png"
+        },
+        {
             "id": "FW50-518A",
             "name": "GOLDEN 11.0 LB/1.6 Cu Ft Portable Washer - White",
             "category": "Major Appliances",
@@ -3654,6 +3414,16 @@
             "price": "300.00",
             "available": 999,
             "image": "images/FW50-518A.png"
+        },
+        {
+            "id": "FW70-1558L",
+            "name": "GOLDEN 15.4 LB/1.9 Cu Ft Portable Washer - White",
+            "category": "Major Appliances",
+            "parent_category": "Major Appliances",
+            "sub_category": "Laundry",
+            "price": "330.00",
+            "available": 999,
+            "image": "images/FW70-1558L.png"
         },
         {
             "id": "GYJ60-88F1",
@@ -3704,16 +3474,6 @@
             "price": "16.00",
             "available": 999,
             "image": "images/SM-720-5000.png"
-        },
-        {
-            "id": "M-106-SIL",
-            "name": "QFX Cardioid Dynamic Microphone + 10Ft Microphone Cable, Silver",
-            "category": "Microphones",
-            "parent_category": "Audio",
-            "sub_category": "Microphones",
-            "price": "5.00",
-            "available": 999,
-            "image": "images/M-106-SIL.png"
         },
         {
             "id": "M-336",
@@ -3812,7 +3572,7 @@
             "parent_category": "Audio",
             "sub_category": "Microphones",
             "price": "30.00",
-            "available": 999,
+            "available": 9,
             "image": "images/MCX11R.png"
         },
         {
@@ -3834,16 +3594,6 @@
             "price": "55.00",
             "available": 999,
             "image": "images/MCX21.png"
-        },
-        {
-            "id": "MPH-20",
-            "name": "Audiobox PRO Wireless Microphone x 2",
-            "category": "Microphones",
-            "parent_category": "Audio",
-            "sub_category": "Microphones",
-            "price": "22.00",
-            "available": 999,
-            "image": "images/MPH-20.png"
         },
         {
             "id": "3043",
@@ -4116,16 +3866,6 @@
             "image": "images/HPAMP750.png"
         },
         {
-            "id": "CS5119",
-            "name": "VTech DECT 6.0 Cordless Phone W/Call Wait",
-            "category": "Phones",
-            "parent_category": "Communications",
-            "sub_category": "Phones",
-            "price": "25.00",
-            "available": 999,
-            "image": "images/CS5119.png"
-        },
-        {
             "id": "CS5129",
             "name": "VTech DECT 6.0 Cordless Phone",
             "category": "Phones",
@@ -4134,16 +3874,6 @@
             "price": "40.00",
             "available": 999,
             "image": "images/CS5129.png"
-        },
-        {
-            "id": "CS5129-2",
-            "name": "VTech 2 Handset Cordless Phone System with Caller ID/Call Waiting",
-            "category": "Phones",
-            "parent_category": "Communications",
-            "sub_category": "Phones",
-            "price": "55.00",
-            "available": 999,
-            "image": "images/CS5129-2.png"
         },
         {
             "id": "MAP05S1AWT",
@@ -4296,16 +4026,6 @@
             "image": "images/250BX210K.png"
         },
         {
-            "id": "A6CLUB-BLU",
-            "name": "WORRYFREE 200W Wireless Party BT Speaker with One Microphone, Blue",
-            "category": "Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Speakers",
-            "price": "125.00",
-            "available": 8,
-            "image": "images/A6CLUB-BLU.png"
-        },
-        {
             "id": "ABX-1220R",
             "name": "Audiobox Groovestar Portable Party Speaker with Wireless Mic",
             "category": "Speakers",
@@ -4334,6 +4054,16 @@
             "price": "70.00",
             "available": 999,
             "image": "images/ABX-160R.png"
+        },
+        {
+            "id": "ABX-214R",
+            "name": "Audiobox Dual 12\" Portable PA Speaker",
+            "category": "Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Speakers",
+            "price": "120.00",
+            "available": 6,
+            "image": "images/ABX-214R.png"
         },
         {
             "id": "ABX-810R",
@@ -4372,7 +4102,7 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "13.00",
-            "available": 999,
+            "available": 7,
             "image": "images/BT-1010-BLU.png"
         },
         {
@@ -4384,16 +4114,6 @@
             "price": "13.00",
             "available": 999,
             "image": "images/BT-1010-RED.png"
-        },
-        {
-            "id": "BT-10BL",
-            "name": "QFX Portable Rechargeable BT Bazooka Party Speaker, Blue",
-            "category": "Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Speakers",
-            "price": "13.00",
-            "available": 999,
-            "image": "images/BT-10BL.png"
         },
         {
             "id": "BT-17-BLK",
@@ -4462,18 +4182,8 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "18.00",
-            "available": 999,
+            "available": 9,
             "image": "images/BT-1956-BLU.png"
-        },
-        {
-            "id": "BT-1956-RED",
-            "name": "QFX Bluetooth 1956 Pickup Truck Replica Speaker, 3-inch Speakers, Red",
-            "category": "Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Speakers",
-            "price": "18.00",
-            "available": 6,
-            "image": "images/BT-1956-RED.png"
         },
         {
             "id": "BT-1985-BLK",
@@ -4482,7 +4192,7 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "23.00",
-            "available": 999,
+            "available": 9,
             "image": "images/BT-1985-BLK.png"
         },
         {
@@ -4494,16 +4204,6 @@
             "price": "23.00",
             "available": 999,
             "image": "images/BT-1985-BLU.png"
-        },
-        {
-            "id": "BT-2024-BLK",
-            "name": "QFX Retro Truck Dual 2\u201d BT Speaker with Bass Radiator and On-The-Go LED Lights, Black",
-            "category": "Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Speakers",
-            "price": "18.00",
-            "available": 999,
-            "image": "images/BT-2024-BLK.png"
         },
         {
             "id": "BT-2024-SIL",
@@ -4622,18 +4322,8 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "13.00",
-            "available": 9,
+            "available": 6,
             "image": "images/BT-64-BLK.png"
-        },
-        {
-            "id": "BT-8",
-            "name": "QFX 8\" Portable BT Speaker w/ Wired Mic",
-            "category": "Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Speakers",
-            "price": "37.00",
-            "available": 999,
-            "image": "images/BT-8.png"
         },
         {
             "id": "BT248B",
@@ -4812,7 +4502,7 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "403.00",
-            "available": 999,
+            "available": 7,
             "image": "images/E-1500.png"
         },
         {
@@ -4886,16 +4576,6 @@
             "image": "images/HPNKARLU.png"
         },
         {
-            "id": "HPNPRMN1",
-            "name": "Sentry Mini Projector with Speaker and Remote",
-            "category": "Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Speakers",
-            "price": "30.00",
-            "available": 8,
-            "image": "images/HPNPRMN1.png"
-        },
-        {
             "id": "HPXBT701",
             "name": "Sentry BT Deep BASS Wireless Headphones",
             "category": "Speakers",
@@ -4966,16 +4646,6 @@
             "image": "images/HPXSPBTRGB.png"
         },
         {
-            "id": "KB-85R",
-            "name": "Dolphin Portable 8\" Karaoke Speaker w/ Tablet",
-            "category": "Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Speakers",
-            "price": "225.00",
-            "available": 6,
-            "image": "images/KB-85R.png"
-        },
-        {
             "id": "KP-500",
             "name": "Dolphin Portable Karaoke Speaker w/ Mic Stand",
             "category": "Speakers",
@@ -5012,7 +4682,7 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "18.00",
-            "available": 8,
+            "available": 6,
             "image": "images/MD565-BLK.png"
         },
         {
@@ -5212,7 +4882,7 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "60.00",
-            "available": 999,
+            "available": 9,
             "image": "images/PBX-831.png"
         },
         {
@@ -5334,16 +5004,6 @@
             "price": "95.00",
             "available": 999,
             "image": "images/SP-1217RBT.png"
-        },
-        {
-            "id": "SP-1500RBT",
-            "name": "Dolphin Party Speaker",
-            "category": "Speakers",
-            "parent_category": "Audio",
-            "sub_category": "Speakers",
-            "price": "155.00",
-            "available": 7,
-            "image": "images/SP-1500RBT.png"
         },
         {
             "id": "SP-18RBT",
@@ -5574,6 +5234,16 @@
             "price": "500.00",
             "available": 6,
             "image": "images/XL-2120.png"
+        },
+        {
+            "id": "XL-4120",
+            "name": "Dolphin Quad 12\" Event Speaker w/ Android Tab",
+            "category": "Speakers",
+            "parent_category": "Audio",
+            "sub_category": "Speakers",
+            "price": "710.00",
+            "available": 6,
+            "image": "images/XL-4120.png"
         },
         {
             "id": "ANT-100",
@@ -5816,16 +5486,6 @@
             "image": "images/SM-720-8318A.png"
         },
         {
-            "id": "SM-720-8532",
-            "name": "Emerald Full Motion Wall Mount 26-70\" TV's",
-            "category": "TV Wall Bracket",
-            "parent_category": "Home & Office",
-            "sub_category": "TV Wall Bracket",
-            "price": "28.00",
-            "available": 999,
-            "image": "images/SM-720-8532.png"
-        },
-        {
             "id": "SM-720-8550",
             "name": "Emerald Full Motion Wall Mount 26\" to 70\" TV's",
             "category": "TV Wall Bracket",
@@ -5834,16 +5494,6 @@
             "price": "32.00",
             "available": 999,
             "image": "images/SM-720-8550.png"
-        },
-        {
-            "id": "SM-720-8712",
-            "name": "Emerald Full Motion Wall Mount 32\" to 85\"",
-            "category": "TV Wall Bracket",
-            "parent_category": "Home & Office",
-            "sub_category": "TV Wall Bracket",
-            "price": "30.00",
-            "available": 8,
-            "image": "images/SM-720-8712.png"
         },
         {
             "id": "SM-720-8910",
@@ -6001,7 +5651,7 @@
             "category": "Window AC",
             "parent_category": "Air & Climate Control",
             "sub_category": "Window AC",
-            "price": "160.00",
+            "price": "170.00",
             "available": 999,
             "image": "images/FFRA051WAE.png"
         },
@@ -6054,16 +5704,6 @@
             "price": "451.00",
             "available": 999,
             "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
-        },
-        {
-            "id": "RMW12SQW-B/X",
-            "name": "Midea 12,000 BTU Smart Inverter U-Shaped Window Air Conditioner, 35% Energy Savings, Extreme Quiet",
-            "category": "Window AC",
-            "parent_category": "Air & Climate Control",
-            "sub_category": "Window AC",
-            "price": "300.00",
-            "available": 999,
-            "image": "images/RMW12SQW-B-X.png"
         },
         {
             "id": "VAW06R1AWT/ROA",
