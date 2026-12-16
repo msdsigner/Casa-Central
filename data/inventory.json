@@ -423,7 +423,7 @@
             "sub_category": "Beverage Centers",
             "price": "370.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HBC164N6SS.png"
         },
         {
             "id": "62683G",
@@ -1863,7 +1863,7 @@
             "sub_category": "Fans",
             "price": "35.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/BHF136193153ERB-ROA.png"
         },
         {
             "id": "BNS-15K/ROA",
@@ -1873,7 +1873,7 @@
             "sub_category": "Fans",
             "price": "15.00",
             "available": 2,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/BNS-15K-ROA.png"
         },
         {
             "id": "DFS-400-01/ROA",
@@ -1883,7 +1883,7 @@
             "sub_category": "Fans",
             "price": "50.00",
             "available": 2,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DFS-400-01-ROA.png"
         },
         {
             "id": "DFS-400-10/ROA",
@@ -1893,7 +1893,7 @@
             "sub_category": "Fans",
             "price": "50.00",
             "available": 1,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DFS-400-10-ROA.png"
         },
         {
             "id": "DFS-400-15/ROA",
@@ -1903,7 +1903,7 @@
             "sub_category": "Fans",
             "price": "50.00",
             "available": 3,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DFS-400-15-ROA.png"
         },
         {
             "id": "DQ1709/ROA",
@@ -1913,7 +1913,7 @@
             "sub_category": "Fans",
             "price": "20.00",
             "available": 1,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DQ1709-ROA.png"
         },
         {
             "id": "DQ1709/XS",
@@ -1923,7 +1923,7 @@
             "sub_category": "Fans",
             "price": "20.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/DQ1709-XS.png"
         },
         {
             "id": "F-16SMB",
@@ -2093,7 +2093,7 @@
             "sub_category": "Fans",
             "price": "27.00",
             "available": 2,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/FW606-15A-ROA.png"
         },
         {
             "id": "H-3013",
@@ -2123,7 +2123,7 @@
             "sub_category": "Fans",
             "price": "30.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSH20Q3ABB-ROA.png"
         },
         {
             "id": "MSH20Q3AWW/RBO",
@@ -2143,7 +2143,7 @@
             "sub_category": "Fans",
             "price": "30.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSH20Q3AWW-ROA.png"
         },
         {
             "id": "MSH23FT3DSBV/ROA",
@@ -2173,7 +2173,7 @@
             "sub_category": "Fans",
             "price": "35.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MSHC23R6-ROA.png"
         },
         {
             "id": "MSWMT24JR/RBO",
@@ -2203,7 +2203,7 @@
             "sub_category": "Fans",
             "price": "50.00",
             "available": 4,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MTDR-06WC-ROA.png"
         },
         {
             "id": "NT15-20A/G",
@@ -2223,7 +2223,7 @@
             "sub_category": "Fans",
             "price": "29.00",
             "available": 1,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PH-19J-ROA.png"
         },
         {
             "id": "PSH08F1ABB/RBO",
@@ -2243,7 +2243,7 @@
             "sub_category": "Fans",
             "price": "20.00",
             "available": 1,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PSH08F1ABB-ROA.png"
         },
         {
             "id": "PSH08F1AWW/ROA",
@@ -2253,7 +2253,7 @@
             "sub_category": "Fans",
             "price": "20.00",
             "available": 2,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/PSH08F1AWW-ROA.png"
         },
         {
             "id": "PSH20Q3ABB/RBO",
@@ -2373,7 +2373,7 @@
             "sub_category": "Fans",
             "price": "35.00",
             "available": 7,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH0702ABB-ROA.png"
         },
         {
             "id": "WSH0702AWW/RBO",
@@ -2423,7 +2423,7 @@
             "sub_category": "Fans",
             "price": "35.00",
             "available": 1,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH3-1002-WHT-ROA.png"
         },
         {
             "id": "WSH3-1004-WHT/ROA",
@@ -2433,7 +2433,7 @@
             "sub_category": "Fans",
             "price": "30.00",
             "available": 3,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WSH3-1004-WHT-ROA.png"
         },
         {
             "id": "50HPBT500S",
@@ -7043,7 +7043,7 @@
             "sub_category": "Window AC",
             "price": "290.00",
             "available": 2,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/HLAW0825TW-ROA.png"
         },
         {
             "id": "LW5024",
@@ -7073,7 +7073,7 @@
             "sub_category": "Window AC",
             "price": "196.00",
             "available": 2,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW06R1WWT-T-ROA.png"
         },
         {
             "id": "MAW08HV1CWT/ROA",
@@ -7083,7 +7083,7 @@
             "sub_category": "Window AC",
             "price": "379.00",
             "available": 3,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW08HV1CWT-ROA.png"
         },
         {
             "id": "MAW08S1DWT-T/ROA",
@@ -7093,7 +7093,7 @@
             "sub_category": "Window AC",
             "price": "225.00",
             "available": 8,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW08S1DWT-T-ROA.png"
         },
         {
             "id": "MAW08S1YWT/ROA",
@@ -7113,7 +7113,7 @@
             "sub_category": "Window AC",
             "price": "319.00",
             "available": 1,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW10S1DWBL-T-ROA.png"
         },
         {
             "id": "MAW12AV1QWT",
@@ -7133,7 +7133,7 @@
             "sub_category": "Window AC",
             "price": "420.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW12AV1QWT-C-ROA.png"
         },
         {
             "id": "MAW14RV1CWT/ROA",
@@ -7143,7 +7143,7 @@
             "sub_category": "Window AC",
             "price": "451.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW14RV1CWT-ROA.png"
         },
         {
             "id": "MAW14S1YWT/ROA",
@@ -7153,7 +7153,7 @@
             "sub_category": "Window AC",
             "price": "451.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/MAW14S1YWT-ROA.png"
         },
         {
             "id": "RAC-WK0512CMRU/ROA",
@@ -7163,7 +7163,7 @@
             "sub_category": "Window AC",
             "price": "240.00",
             "available": 1,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/RAC-WK0512CMRU-ROA.png"
         },
         {
             "id": "RAC-WK0612CRRU/ROA",
@@ -7183,7 +7183,7 @@
             "sub_category": "Window AC",
             "price": "229.00",
             "available": 6,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/VAW06R1AWT-ROA.png"
         },
         {
             "id": "VAW06R1AWTS/ROA",
@@ -7193,7 +7193,7 @@
             "sub_category": "Window AC",
             "price": "229.00",
             "available": 3,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/VAW06R1AWTS-ROA.png"
         },
         {
             "id": "VWCS05CWT/ROA",
@@ -7253,7 +7253,7 @@
             "sub_category": "Window AC",
             "price": "479.00",
             "available": 999,
-            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+            "image": "images/WK1515CWRU-ROA.png"
         }
     ]
 }
