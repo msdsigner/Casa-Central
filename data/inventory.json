@@ -1,5 +1,5 @@
 {
-    "last_updated": "December 21, 2026",
+    "last_updated": "December 22, 2026",
     "downloads": {
         "pdf": "https://drive.google.com/uc?export=download&id=1gC_iZJLeoH-_A9waEBsoNpv8BbnvvdnR",
         "excel": "https://drive.google.com/uc?export=download&id=1jphLKnNkJ26SGBvUR6F9e8Gb7kV0ROQx"
@@ -352,7 +352,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Air Fryer & Toaster",
             "price": "65.00",
-            "available": 4,
+            "available": 2,
             "image": "images/WTO1-1001-BLK.png"
         },
         {
@@ -394,6 +394,16 @@
             "price": "24.00",
             "available": 999,
             "image": "images/HPXSPBT14.png"
+        },
+        {
+            "id": "RC551",
+            "name": "RCA Digital Radio Alarm Clock",
+            "category": "Alarm Clocks",
+            "parent_category": "Home & Office",
+            "sub_category": "Alarm Clocks",
+            "price": "17.00",
+            "available": 1,
+            "image": "images/RC551.png"
         },
         {
             "id": "RCD5",
@@ -524,16 +534,6 @@
             "price": "13.90",
             "available": 999,
             "image": "images/CE-BL029.png"
-        },
-        {
-            "id": "CE-BL229",
-            "name": "Continental 8 Speed Blender 48oz Plastic Jar - Black",
-            "category": "Blenders & Mixers",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Blenders & Mixers",
-            "price": "28.00",
-            "available": 999,
-            "image": "images/CE-BL229.png"
         },
         {
             "id": "CE-MX119",
@@ -812,8 +812,18 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Blenders & Mixers",
             "price": "30.00",
-            "available": 4,
+            "available": 3,
             "image": "images/JB-220B.png"
+        },
+        {
+            "id": "JB-220R",
+            "name": "BRENTWOOD 12 Speed Blender Plastic Jar - Red",
+            "category": "Blenders & Mixers",
+            "parent_category": "Kitchen Appliances",
+            "sub_category": "Blenders & Mixers",
+            "price": "30.00",
+            "available": 2,
+            "image": "images/JB-220R.png"
         },
         {
             "id": "JB-220W",
@@ -966,6 +976,16 @@
             "image": "images/MG-400W.png"
         },
         {
+            "id": "R50190-RBO",
+            "name": "Hamilton Beach 10spd Plastic Blender - RB",
+            "category": "Blenders & Mixers",
+            "parent_category": "Refurbished / Reconditioned",
+            "sub_category": "Blenders & Mixers",
+            "price": "24.00",
+            "available": 6,
+            "image": "images/R50190-RBO.png"
+        },
+        {
             "id": "R56202-RBO",
             "name": "Hamilton Beach Electronic Touchpad Glass Jar Blender - RB",
             "category": "Blenders & Mixers",
@@ -1052,7 +1072,7 @@
             "parent_category": "Audio",
             "sub_category": "Boombox",
             "price": "117.00",
-            "available": 5,
+            "available": 2,
             "image": "images/EPB-3002.png"
         },
         {
@@ -1302,7 +1322,7 @@
             "parent_category": "Electronics",
             "sub_category": "CD/DVD Player",
             "price": "27.00",
-            "available": 999,
+            "available": 8,
             "image": "images/VP-109-BLK.png"
         },
         {
@@ -1454,16 +1474,6 @@
             "price": "12.00",
             "available": 999,
             "image": "images/885.png"
-        },
-        {
-            "id": "CE-CM249",
-            "name": "Continental Coffee Maker, 12-Cup Capacity, Pause & Serve",
-            "category": "Coffee & Tea",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Coffee & Tea",
-            "price": "22.00",
-            "available": 1,
-            "image": "images/CE-CM249.png"
         },
         {
             "id": "CE-CM389",
@@ -1822,8 +1832,18 @@
             "parent_category": "Major Appliances",
             "sub_category": "Compact Refrigerator",
             "price": "200.00",
-            "available": 9,
+            "available": 999,
             "image": "images/HRC033AWE.png"
+        },
+        {
+            "id": "HRT031AVE",
+            "name": "Hisense 3.1 Cu. Ft. Double Door Compact Refrigerator",
+            "category": "Major Appliances",
+            "parent_category": "Major Appliances",
+            "sub_category": "Compact Refrigerator",
+            "price": "200.00",
+            "available": 4,
+            "image": "images/HRT031AVE.png"
         },
         {
             "id": "HAP9435B",
@@ -1946,13 +1966,33 @@
             "image": "images/VPMS05BWT-ROA.png"
         },
         {
+            "id": "VPMS05BWT/ROA/NR",
+            "name": "Vissani 5000 BTU115V Portable Air Conditioner/Dehumidifier, RB, No Remote",
+            "category": "Dehumidifier",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Dehumidifier",
+            "price": "289.00",
+            "available": 999,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
+            "id": "VPQS05BWT/X",
+            "name": "Vissani 5000 BTU 115V Portable Air Conditioner/Dehumidifier",
+            "category": "Dehumidifier",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Dehumidifier",
+            "price": "289.00",
+            "available": 999,
+            "image": "images/VPQS05BWT-X.png"
+        },
+        {
             "id": "37210",
             "name": "GE 6 Outlet Surge Protector, 840 Joules 4' Cord, White",
             "category": "Electronics",
             "parent_category": "Electronics",
             "sub_category": "Electronics",
             "price": "8.00",
-            "available": 1,
+            "available": 3,
             "image": "images/37210.png"
         },
         {
@@ -1992,7 +2032,7 @@
             "parent_category": "Air & Climate Control",
             "sub_category": "Fans",
             "price": "42.00",
-            "available": 999,
+            "available": 9,
             "image": "images/5165.png"
         },
         {
@@ -2292,12 +2332,12 @@
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Fans",
             "price": "30.00",
-            "available": 6,
+            "available": 999,
             "image": "images/MSH20Q3ABB-RBO.png"
         },
         {
             "id": "MSH20Q3ABB/ROA",
-            "name": "Midea 1500W Electric Quartz Radiant Heater RB - Black ",
+            "name": "Midea 1500W Electric Quartz Radiant Heater RB - Black",
             "category": "Fans",
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Fans",
@@ -2422,7 +2462,7 @@
             "parent_category": "Air & Climate Control",
             "sub_category": "Fans",
             "price": "23.00",
-            "available": 2,
+            "available": 8,
             "image": "images/NT15-20A-G.png"
         },
         {
@@ -2626,6 +2666,16 @@
             "image": "images/WSH0702AWW-ROA.png"
         },
         {
+            "id": "WSH10C2ABB/RBO",
+            "name": "Mainstays 1500W Ceramic Fan-Force Electric Space Heater RB - Black",
+            "category": "Fans",
+            "parent_category": "Refurbished / Reconditioned",
+            "sub_category": "Fans",
+            "price": "15.00",
+            "available": 999,
+            "image": "images/WSH10C2ABB-RBO.png"
+        },
+        {
             "id": "WSH10C2ABB/ROA",
             "name": "Mainstays 1500W Ceramic Fan-Force Electric Space Heater RB - Black, RB",
             "category": "Fans",
@@ -2634,6 +2684,16 @@
             "price": "15.00",
             "available": 999,
             "image": "images/WSH10C2ABB-ROA.png"
+        },
+        {
+            "id": "WSH10C2AWW/RBO",
+            "name": "Mainstay 1500W Ceramic Fan Forced Heater RB - White",
+            "category": "Fans",
+            "parent_category": "Refurbished / Reconditioned",
+            "sub_category": "Fans",
+            "price": "15.00",
+            "available": 999,
+            "image": "images/WSH10C2AWW-RBO.png"
         },
         {
             "id": "WSH10C2AWW/ROA",
@@ -2804,16 +2864,6 @@
             "price": "4.50",
             "available": 999,
             "image": "images/FEP910K.png"
-        },
-        {
-            "id": "HP-20-BLK",
-            "name": "QFX BT Wireless & Wired On-Ear Stereo Headphones, Black",
-            "category": "Headphones & Earphones",
-            "parent_category": "Audio",
-            "sub_category": "Headphones & Earphones",
-            "price": "16.00",
-            "available": 999,
-            "image": "images/HP-20-BLK.png"
         },
         {
             "id": "HP-E110",
@@ -3447,7 +3497,7 @@
         },
         {
             "id": "MUZ40031W-BLK",
-            "name": "Muze Melody True Wireless Bluetooth Earbuds -Black ",
+            "name": "Muze Melody True Wireless Bluetooth Earbuds -Black",
             "category": "Headphones & Earphones",
             "parent_category": "Audio",
             "sub_category": "Headphones & Earphones",
@@ -3612,7 +3662,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "26.00",
-            "available": 7,
+            "available": 3,
             "image": "images/CE23219.png"
         },
         {
@@ -3812,7 +3862,7 @@
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Heating & Cooking",
             "price": "100.00",
-            "available": 3,
+            "available": 1,
             "image": "images/NNSU64LBC-RBO.png"
         },
         {
@@ -3822,7 +3872,7 @@
             "parent_category": "Refurbished / Reconditioned",
             "sub_category": "Heating & Cooking",
             "price": "100.00",
-            "available": 4,
+            "available": 1,
             "image": "images/NNSU64LWC-RBO.png"
         },
         {
@@ -4132,7 +4182,7 @@
             "parent_category": "Kitchen Appliances",
             "sub_category": "Heating & Cooking",
             "price": "25.00",
-            "available": 999,
+            "available": 8,
             "image": "images/TS-700S.png"
         },
         {
@@ -4144,16 +4194,6 @@
             "price": "25.00",
             "available": 999,
             "image": "images/TS-810.png"
-        },
-        {
-            "id": "TS-821",
-            "name": "BRENTWOOD Non-Stick Electric Griddle w/ Drip Tray, Adjustable Temperature, & Cool Touch Handles, Black",
-            "category": "Heating & Cooking",
-            "parent_category": "Kitchen Appliances",
-            "sub_category": "Heating & Cooking",
-            "price": "35.00",
-            "available": 2,
-            "image": "images/TS-821.png"
         },
         {
             "id": "BT-47-BLU",
@@ -4272,7 +4312,7 @@
             "parent_category": "Audio",
             "sub_category": "Home Radio",
             "price": "45.00",
-            "available": 999,
+            "available": 7,
             "image": "images/J-230BT-BLU.png"
         },
         {
@@ -4282,7 +4322,7 @@
             "parent_category": "Audio",
             "sub_category": "Home Radio",
             "price": "45.00",
-            "available": 3,
+            "available": 1,
             "image": "images/J-230BT-RED.png"
         },
         {
@@ -4392,18 +4432,8 @@
             "parent_category": "Audio",
             "sub_category": "Home Radio",
             "price": "28.00",
-            "available": 4,
+            "available": 1,
             "image": "images/R-334BT-BLU.png"
-        },
-        {
-            "id": "R-334BT-RED",
-            "name": "QFX Solar Rechargeable AM/FM/SW BT Radio + Flashlight + Floodlight, Red",
-            "category": "Home Radio",
-            "parent_category": "Audio",
-            "sub_category": "Home Radio",
-            "price": "28.00",
-            "available": 7,
-            "image": "images/R-334BT-RED.png"
         },
         {
             "id": "R-42BT",
@@ -4424,6 +4454,16 @@
             "price": "8.00",
             "available": 999,
             "image": "images/R-71.png"
+        },
+        {
+            "id": "RETRO-10",
+            "name": "QFX Retro Radio AM/FM",
+            "category": "Home Radio",
+            "parent_category": "Audio",
+            "sub_category": "Home Radio",
+            "price": "12.00",
+            "available": 6,
+            "image": "images/RETRO-10.png"
         },
         {
             "id": "SCR-75-BLK",
@@ -4926,16 +4966,6 @@
             "image": "images/3043.png"
         },
         {
-            "id": "9243-4501",
-            "name": "WAHL HomeCut Combo 23-Pc Complete Haircutting Kit",
-            "category": "Personal Care",
-            "parent_category": "Health and Personal Care",
-            "sub_category": "Personal Care",
-            "price": "35.00",
-            "available": 4,
-            "image": "images/9243-4501.png"
-        },
-        {
             "id": "9314-300",
             "name": "Wahl Quick Cut 10-Pc Haircutting Kit",
             "category": "Personal Care",
@@ -4944,16 +4974,6 @@
             "price": "18.00",
             "available": 999,
             "image": "images/9314-300.png"
-        },
-        {
-            "id": "9916-817",
-            "name": "Wahl Beard with Self-Sharpening Carbon Steel Blades",
-            "category": "Personal Care",
-            "parent_category": "Health and Personal Care",
-            "sub_category": "Personal Care",
-            "price": "27.00",
-            "available": 1,
-            "image": "images/9916-817.png"
         },
         {
             "id": "CBF1-2001-BLK",
@@ -5057,7 +5077,7 @@
         },
         {
             "id": "CPH1-9011-BOX",
-            "name": "Xtreme Pure Silk Tapered Curling Wand ",
+            "name": "Xtreme Pure Silk Tapered Curling Wand",
             "category": "Personal Care",
             "parent_category": "Health and Personal Care",
             "sub_category": "Personal Care",
@@ -5124,16 +5144,6 @@
             "price": "5.50",
             "available": 999,
             "image": "images/CXT1-3500-WM1.png"
-        },
-        {
-            "id": "CXT1-6002-HYP",
-            "name": "Xtreme Cutting Edge Rechargeable Hypoallergenic T-Blade Zero Gapped Trimmer",
-            "category": "Personal Care",
-            "parent_category": "Health and Personal Care",
-            "sub_category": "Personal Care",
-            "price": "12.00",
-            "available": 2,
-            "image": "images/CXT1-6002-HYP.png"
         },
         {
             "id": "HC244NGB",
@@ -5276,6 +5286,16 @@
             "image": "images/MAP05S1AWT.png"
         },
         {
+            "id": "PX0611CWRU/RB/NR",
+            "name": "Toshiba 6,000 BTU (10,000 BTU ASHRAE) 115-VOLT Smart Portable AC, White, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Portable AC",
+            "price": "270.00",
+            "available": 999,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PX0611CWRU/ROA",
             "name": "Toshiba 6,000 BTU (10,000 BTU ASHRAE) 115-VOLT Smart Portable AC, White, RB",
             "category": "Portable AC",
@@ -5284,6 +5304,16 @@
             "price": "270.00",
             "available": 999,
             "image": "images/PX0611CWRU-ROA.png"
+        },
+        {
+            "id": "PX0611CWRU/ROA/NR",
+            "name": "Toshiba 6,000 BTU (10,000 BTU ASHRAE) 115-VOLT Smart Portable AC, White, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Portable AC",
+            "price": "270.00",
+            "available": 999,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "PX0612CWRU/ROA",
@@ -5296,6 +5326,16 @@
             "image": "images/PX0612CWRU-ROA.png"
         },
         {
+            "id": "PX0811CWRU/RB/NR",
+            "name": "Toshiba 8,000/12,000 BTU 115-VOLT Smart Portable AC, White, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Portable AC",
+            "price": "240.00",
+            "available": 999,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PX0811CWRU/ROA",
             "name": "Toshiba 8,000/12,000 BTU 115-VOLT Smart Portable AC, White, RB",
             "category": "Portable AC",
@@ -5306,6 +5346,16 @@
             "image": "images/PX0811CWRU-ROA.png"
         },
         {
+            "id": "PX0811CWRU/ROA/NR",
+            "name": "Toshiba 8,000/12,000 BTU 115-VOLT Smart Portable AC, White, RB, No Remote",
+            "category": "Portable AC",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Portable AC",
+            "price": "240.00",
+            "available": 999,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
+        },
+        {
             "id": "PX0812CWRU/ROA",
             "name": "Toshiba 8,000 (DOE) BTU Portable Air Conditioner, Cools 350 sq. ft., RB",
             "category": "Portable AC",
@@ -5314,6 +5364,16 @@
             "price": "299.00",
             "available": 999,
             "image": "images/PX0812CWRU-ROA.png"
+        },
+        {
+            "id": "PX0812CWRU/ROA/NR",
+            "name": "Toshiba 8,000 (DOE) BTU Portable Air Conditioner, Cools 350 sq. ft., RB, No remote",
+            "category": "Portable AC",
+            "parent_category": "Air & Climate Control",
+            "sub_category": "Portable AC",
+            "price": "299.00",
+            "available": 999,
+            "image": "https://via.placeholder.com/150/f0f0f0/888888?text=No+Image"
         },
         {
             "id": "S-15051",
@@ -6482,7 +6542,7 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "115.00",
-            "available": 999,
+            "available": 8,
             "image": "images/PBX-265.png"
         },
         {
@@ -6607,12 +6667,12 @@
         },
         {
             "id": "RXC-2BT",
-            "name": "Audiobox Cassette Player with Radio BT ",
+            "name": "Audiobox Cassette Player with Radio BT",
             "category": "Speakers",
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "25.00",
-            "available": 999,
+            "available": 5,
             "image": "images/RXC-2BT.png"
         },
         {
@@ -6722,7 +6782,7 @@
             "parent_category": "Audio",
             "sub_category": "Speakers",
             "price": "155.00",
-            "available": 4,
+            "available": 2,
             "image": "images/SP-1500RBT.png"
         },
         {
